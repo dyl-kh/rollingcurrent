@@ -1,10 +1,13 @@
-// Replace these placeholders with Liam's public details before launch.
 export const contact = {
-  email: "hello@rollingcurrent.com.au",
+  email: "rollingcurrent@gmail.com",
   phone: "",
   socials: [
-    { name: "Instagram", url: "" },
-    { name: "Facebook", url: "" },
+    { name: "Instagram", url: "https://www.instagram.com/rollingcurrent/" },
+    {
+      name: "Facebook",
+      url: "https://www.facebook.com/profile.php?id=61577973760805",
+    },
+    { name: "TikTok", url: "https://www.tiktok.com/@rollingcurrent" },
     { name: "YouTube", url: "" },
-  ],
-}
+  ] as const,
+};

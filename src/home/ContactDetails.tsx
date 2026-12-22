@@ -1,4 +1,4 @@
-import { contact } from "@/data/contact"
+import { contact } from "@/data/contact";
 
 export default function ContactDetails() {
   return (
@@ -25,7 +25,7 @@ export default function ContactDetails() {
         <h3 className="font-display font-semibold text-xl mb-2">
           Mobile installations
         </h3>
-        <p>Geelong and regional western and central Victoria</p>
+        <p>Geelong, regional western and central Victoria</p>
         <a className="underline underline-offset-4" href="#service-area">
           See the coverage map
         </a>
@@ -37,5 +37,5 @@ export default function ContactDetails() {
         <p>24/7 support on every build, with optional remote monitoring.</p>
       </div>
     </div>
-  )
+  );
 }

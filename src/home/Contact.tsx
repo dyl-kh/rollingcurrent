@@ -10,7 +10,7 @@ export default function Contact() {
           label="Get in touch"
           title="Tell Liam about your build"
           width="sm"
-          description="Include your town, vehicle and what you want to power so we can plan your mobile installation."
+          description="Include your location, vehicle and what you want to power so we can plan your mobile installation."
         />
         <div className="grid md:grid-cols-5 gap-12 items-start">
           <ContactDetails />

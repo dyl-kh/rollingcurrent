@@ -1,0 +1,90 @@
+media:
+  input: public/uploads
+  output: /uploads
+content:
+  - name: gallery
+    label: Gallery builds
+    type: collection
+    path: content/gallery
+    format: json
+    filename: '{primary}.json'
+    fields:
+      - {name: title, label: Build title, type: string, required: true}
+      - {name: vehicle, label: Vehicle, type: string, required: true}
+      - {name: category, label: Gallery filter, type: string, required: true, description: Match an existing category exactly or enter a new one.}
+      - {name: image, label: Cover image, type: image, required: true}
+      - name: extraPhotos
+        label: Additional photos
+        type: object
+        list: true
+        fields:
+          - {name: src, label: Photo, type: image, required: true}
+          - {name: alt, label: Photo description, type: string, required: true}
+      - {name: summary, label: Short introduction, type: text, required: true}
+      - {name: details, label: How it works, type: text, required: true}
+      - {name: highlights, label: Key highlights, type: string, list: true}
+      - name: equipment
+        label: Build sheet
+        type: object
+        list: true
+        required: true
+        fields:
+          - {name: group, label: Section heading, type: string, required: true}
+          - {name: items, label: Checklist items, type: string, list: true, required: true}
+      - name: services
+        label: Services in this build
+        type: reference
+        options:
+          collection: services
+          multiple: true
+          value: '{id}'
+          label: '{title}'
+          search: title
+      - {name: reelUrl, label: Instagram reel URL, type: string, pattern: '^https://.+$'}
+      - {name: youtubeUrl, label: YouTube URL, type: string, pattern: '^https://.+$'}
+      - {name: featured, label: Feature on homepage, type: boolean, description: The first three featured builds appear on the homepage.}
+      - {name: order, label: Display order, type: number, description: Lowest first. Leave blank to show last.}
+  - name: services
+    label: Services
+    type: collection
+    path: content/services
+    format: json
+    filename: '{id}.json'
+    fields:
+      - {name: title, label: Service name, type: string, required: true}
+      - name: id
+        label: Service URL name
+        type: string
+        required: true
+        description: Use a unique short name like dual-battery. Keep this unchanged after publishing so existing links work.
+        pattern: '^[a-z0-9]+(-[a-z0-9]+)*$'
+      - {name: summary, label: Card summary, type: text, required: true}
+      - {name: desc, label: Full description, type: text, required: true}
+      - name: icon
+        label: Icon
+        type: select
+        required: true
+        options:
+          values: [dual-battery, solar, dc-dc, canopy, touring, lighting, uhf, towing, rear-view, repairs]
+      - name: related
+        label: Related service
+        type: reference
+        options:
+          collection: services
+          value: '{id}'
+          label: '{title}'
+          search: title
+      - {name: featured, label: Feature on homepage, type: boolean}
+      - {name: order, label: Display order, type: number, description: Lowest first. Leave blank to show last.}
+  - name: about
+    label: About us
+    type: file
+    path: content/about.json
+    fields:
+      - {name: image, label: Hero photo, type: image, required: true}
+      - {name: heading, label: Headline, type: string, required: true}
+      - {name: intro, label: Introduction, type: text, required: true}
+      - {name: storyHeading, label: Story heading, type: string, required: true}
+      - {name: story, label: Your story, type: text, required: true, description: Leave a blank line between paragraphs.}
+      - {name: closing, label: Closing sentence, type: string}
+      - {name: link, label: Services link text, type: string, required: true}

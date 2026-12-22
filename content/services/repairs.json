@@ -1,0 +1,9 @@
+{
+  "id": "repairs",
+  "title": "12V repairs and wiring tidy-ups",
+  "summary": "Track down wiring faults and make your circuits easier to identify.",
+  "desc": "Unsure what’s connected to your battery? We trace and label circuits, check cable sizes and fuses, and repair untidy or damaged wiring in existing installations.",
+  "icon": "repairs",
+  "order": 10,
+  "featured": true
+}

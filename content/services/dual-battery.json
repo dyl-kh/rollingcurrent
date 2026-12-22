@@ -1,0 +1,9 @@
+{
+  "id": "dual-battery",
+  "title": "Dual battery systems",
+  "summary": "Run your fridge and lights at camp without draining your starter battery.",
+  "desc": "Keep the fridge, lights and water pump running while you’re parked. We size the second battery around how long you stay off-grid in your horse float, caravan, motorhome or 4WD.",
+  "icon": "dual-battery",
+  "order": 1,
+  "featured": true
+}

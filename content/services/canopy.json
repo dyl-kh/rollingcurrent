@@ -1,0 +1,9 @@
+{
+  "id": "canopy",
+  "title": "Canopy fitouts",
+  "summary": "Put lights, sockets and fridge power where you need them in your canopy.",
+  "desc": "From a weekend fridge setup to a full touring canopy, we plan the wiring, lights and outlets around your drawers, appliances and the way you pack.",
+  "icon": "canopy",
+  "order": 4,
+  "featured": true
+}

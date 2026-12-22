@@ -1,0 +1,33 @@
+{
+  "title": "Touring van reverse camera",
+  "category": "Cameras",
+  "vehicle": "Touring van",
+  "summary": "Rear camera and monitor that stay live while you are manoeuvring.",
+  "details": "Camera at the rear, wired to a monitor up front. The picture comes on with reverse and can be left on while parking on a tight site.",
+  "highlights": [
+    "Reverse activation",
+    "Continuous parking view"
+  ],
+  "services": [
+    "rear-view"
+  ],
+  "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1400&q=80",
+  "order": 5,
+  "featured": false,
+  "equipment": [
+    {
+      "group": "Camera system",
+      "items": [
+        "Rear camera",
+        "Wired front monitor"
+      ]
+    },
+    {
+      "group": "Display modes",
+      "items": [
+        "Automatic activation in reverse",
+        "Manual viewing while parking"
+      ]
+    }
+  ]
+}

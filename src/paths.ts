@@ -14,3 +14,7 @@ export function appPathname(): string {
   }
   return path.replace(/\/$/, "") || "/";
 }
+
+export function mediaUrl(src: string) {
+  return src.startsWith("/") ? withBase(src) : src
+}

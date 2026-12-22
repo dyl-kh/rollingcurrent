@@ -13,7 +13,7 @@ export default function SectionHeading({
 }: SectionHeadingProps) {
   return (
     <div className="text-center mb-14">
-      <p className="text-[#e04a1a] text-sm font-semibold mb-3">{label}</p>
+      <p className="text-accent text-sm font-semibold mb-3">{label}</p>
       <h2 className="font-display text-4xl font-bold text-[#1c2b3a]">
         {title}
       </h2>

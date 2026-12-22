@@ -1,0 +1,41 @@
+{
+  "title": "Horse float for event weekends",
+  "category": "Horse floats",
+  "vehicle": "Two-horse float",
+  "summary": "Power for early starts, overnight stays and packing up after dark at the showgrounds.",
+  "details": "A dedicated house battery runs the fridge, water pump and living area lights while the tow vehicle is disconnected. Fixed solar tops it up during the day. A DC-DC charger draws power through an Anderson plug on the drive home. Separate switches let you light the tack area without turning on every light in the float.",
+  "highlights": [
+    "Fixed solar",
+    "DC-DC charging",
+    "Separate lighting"
+  ],
+  "services": [
+    "dual-battery",
+    "solar",
+    "dc-dc",
+    "towing",
+    "lighting"
+  ],
+  "image": "/uploads/horse-float.svg",
+  "order": 1,
+  "featured": true,
+  "equipment": [
+    {
+      "group": "Power & charging",
+      "items": [
+        "Dedicated house battery",
+        "Fixed solar panels",
+        "DC-DC charger",
+        "Anderson plug connection"
+      ]
+    },
+    {
+      "group": "Living & tack areas",
+      "items": [
+        "Fridge and water pump power",
+        "Living area lighting",
+        "Separate tack area light switches"
+      ]
+    }
+  ]
+}

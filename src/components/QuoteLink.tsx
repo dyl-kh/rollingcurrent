@@ -9,7 +9,7 @@ type QuoteLinkProps = {
 }
 
 export default function QuoteLink({
-  children = "Get a Quote",
+  children = "Get in Touch",
   className = "",
   onClick,
   href = withBase("/#contact"),
@@ -18,7 +18,7 @@ export default function QuoteLink({
     <a
       href={href}
       onClick={onClick}
-      className={`font-display rounded bg-[#e04a1a] text-white text-sm font-semibold hover:bg-[#c43c10] transition-colors ${className}`}
+      className={`font-display rounded bg-accent text-accent-foreground text-sm font-semibold hover:bg-accent-hover transition-colors ${className}`}
     >
       {children}
     </a>

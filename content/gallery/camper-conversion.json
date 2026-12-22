@@ -1,0 +1,34 @@
+{
+  "title": "Camper van electrics",
+  "category": "Fitouts",
+  "vehicle": "Camper van",
+  "summary": "Living electrics for a weekender: lights, USB, and a house battery.",
+  "details": "House battery, fused distribution, warm interior lighting, and USB through the living space. Laid out so the van can sit off-grid for a weekend without a generator.",
+  "highlights": [
+    "USB power",
+    "Warm lighting"
+  ],
+  "services": [
+    "lighting",
+    "dual-battery"
+  ],
+  "image": "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1400&q=80",
+  "order": 8,
+  "featured": false,
+  "equipment": [
+    {
+      "group": "Power distribution",
+      "items": [
+        "House battery",
+        "Fused distribution"
+      ]
+    },
+    {
+      "group": "Living area",
+      "items": [
+        "Warm interior lights",
+        "USB outlets"
+      ]
+    }
+  ]
+}

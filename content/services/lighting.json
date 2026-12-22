@@ -1,0 +1,9 @@
+{
+  "id": "lighting",
+  "title": "Light bars and camp lights",
+  "summary": "Light up the road ahead and your campsite after dark.",
+  "desc": "Light bars and driving lights for dark backroads, plus camp lights where you need them most, from the canopy kitchen to the side of your horse float.",
+  "icon": "lighting",
+  "order": 6,
+  "featured": false
+}

@@ -1,0 +1,9 @@
+{
+  "id": "dc-dc",
+  "title": "DC-DC charging",
+  "summary": "Use the drive between campsites to recharge your house batteries.",
+  "desc": "Charge your house batteries while you drive. We match the charger to your alternator and battery bank, including larger lithium setups for extended trips.",
+  "icon": "dc-dc",
+  "order": 3,
+  "featured": false
+}

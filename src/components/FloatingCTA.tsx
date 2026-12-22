@@ -6,7 +6,7 @@ export default function FloatingCTA({ visible }: { visible: boolean }) {
       tabIndex={visible ? 0 : -1}
       aria-hidden={!visible}
       href={withBase("/#contact")}
-      className={`font-display fixed bottom-6 right-6 z-40 flex items-center gap-2 px-5 py-3 rounded-full bg-[#e04a1a] text-white text-sm font-semibold shadow-lg hover:bg-[#c43c10] transition-all duration-300 ${
+      className={`font-display fixed bottom-6 right-6 z-40 flex items-center gap-2 px-5 py-3 rounded-full bg-accent text-accent-foreground text-sm font-semibold shadow-lg hover:bg-accent-hover transition-all duration-300 ${
         visible
           ? "translate-y-0 opacity-100"
           : "translate-y-16 opacity-0 pointer-events-none"
@@ -19,7 +19,7 @@ export default function FloatingCTA({ visible }: { visible: boolean }) {
           fill="white"
         />
       </svg>
-      Get a Quote
+      Get in Touch
     </a>
   )
 }

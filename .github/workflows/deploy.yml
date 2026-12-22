@@ -38,6 +38,7 @@ jobs:
         run: npm run build
         env:
           # Project site: https://<user>.github.io/rollingcurrent/
+          VITE_WEB3FORMS_ACCESS_KEY: ${{ vars.VITE_WEB3FORMS_ACCESS_KEY }}
           BASE_PATH: /${{ github.event.repository.name }}/
 
       - name: SPA fallback

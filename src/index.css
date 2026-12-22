@@ -12,10 +12,10 @@
   --secondary-foreground: #1c2b3a;
   --muted: #f4f0e8;
   --muted-foreground: #7a7060;
-  --accent: #e04a1a;
+  --accent: #0d92da;
   --accent-foreground: #ffffff;
   --border: #e0d8cc;
-  --ring: #e04a1a;
+  --ring: var(--accent);
   --radius: 6px;
 }
 
@@ -31,6 +31,8 @@
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
+  --color-accent-hover: color-mix(in srgb, var(--accent) 87%, black);
+  --color-accent-active: color-mix(in srgb, var(--accent) 78%, black);
   --color-accent-foreground: var(--accent-foreground);
   --color-border: var(--border);
   --color-ring: var(--ring);

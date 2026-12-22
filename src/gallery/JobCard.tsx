@@ -1,19 +1,17 @@
+import { withBase } from "@/paths"
 import type { Job } from "@/data/jobs"
 
 export default function JobCard({
   job,
   featured,
-  onOpen,
 }: {
   job: Job
   featured?: boolean
-  onOpen: (job: Job) => void
 }) {
   return (
-    <button
-      type="button"
-      onClick={() => onOpen(job)}
-      className={`group relative overflow-hidden rounded-lg text-left border border-[#e0d8cc] bg-[#e8e0d4] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#e04a1a] ${
+    <a
+      href={withBase(`/gallery/${job.id}`)}
+      className={`group relative overflow-hidden rounded-lg text-left border border-[#e0d8cc] bg-[#e8e0d4] focus:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
         featured ? "md:col-span-2" : ""
       }`}
     >
@@ -34,6 +32,6 @@ export default function JobCard({
         </h3>
         <p className="mt-1 text-sm text-white/75">{job.vehicle}</p>
       </div>
-    </button>
+    </a>
   )
 }

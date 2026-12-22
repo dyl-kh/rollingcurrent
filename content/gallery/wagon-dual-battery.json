@@ -1,0 +1,34 @@
+{
+  "title": "Wagon dual battery",
+  "category": "Dual Battery",
+  "vehicle": "4WD wagon",
+  "summary": "Lithium house battery and a DC-DC charger, so the fridge runs all night.",
+  "details": "200Ah lithium, a Victron DC-DC charger, and a fused fridge circuit. The starter battery stays isolated, so the wagon still fires after a cold night.",
+  "highlights": [
+    "200Ah lithium",
+    "Victron charging"
+  ],
+  "services": [
+    "dual-battery",
+    "dc-dc"
+  ],
+  "image": "https://images.unsplash.com/photo-1511527844068-006b95d162c2?auto=format&fit=crop&w=1400&q=80",
+  "order": 2,
+  "featured": true,
+  "equipment": [
+    {
+      "group": "Battery system",
+      "items": [
+        "200Ah lithium house battery",
+        "Starter battery isolation"
+      ]
+    },
+    {
+      "group": "Charging & distribution",
+      "items": [
+        "Victron DC-DC charger",
+        "Fused fridge circuit"
+      ]
+    }
+  ]
+}

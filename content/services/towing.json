@@ -1,0 +1,10 @@
+{
+  "id": "towing",
+  "title": "Anderson plugs and brake controllers",
+  "summary": "Connect your trailer brakes and supply power to your caravan or horse float.",
+  "desc": "We install REDARC brake controllers for towing and size the cabling to your Anderson plug to limit voltage drop between the tow vehicle and your charger.",
+  "related": "dc-dc",
+  "icon": "towing",
+  "order": 8,
+  "featured": false
+}

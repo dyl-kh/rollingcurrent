@@ -1,0 +1,9 @@
+{
+  "id": "touring",
+  "title": "Light vehicle touring builds",
+  "summary": "Plan power, lighting and communications together for your ute or 4WD.",
+  "desc": "Bring us your trip plans and gear list. We’ll put together a complete electrical setup for your ute or 4WD, from auxiliary power and lighting to radios and towing connections.",
+  "icon": "touring",
+  "order": 5,
+  "featured": false
+}

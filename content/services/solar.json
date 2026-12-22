@@ -1,0 +1,9 @@
+{
+  "id": "solar",
+  "title": "Solar arrays",
+  "summary": "Top up your batteries with roof-mounted panels or a portable solar setup.",
+  "desc": "We fit fixed Exotronic panels to suit your roof space and power use. Prefer to park in the shade? A portable array lets you set the panels up in the sun.",
+  "icon": "solar",
+  "order": 2,
+  "featured": true
+}

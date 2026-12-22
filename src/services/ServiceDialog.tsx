@@ -1,23 +1,25 @@
 import { useEffect, useRef } from "react"
-import type { Job } from "@/data/jobs"
+import { SERVICES, type Service } from "@/data/services"
+import ServiceIcon from "./ServiceIcon"
 import QuoteLink from "@/components/QuoteLink"
 import { withBase } from "@/paths"
 
-export default function JobDialog({
-  job,
-  jobs,
+export default function ServiceDialog({
+  service,
   onClose,
   onSelect,
+  showNavigation = true,
 }: {
-  job: Job
-  jobs: Job[]
+  showNavigation?: boolean
+  service: Service
   onClose: () => void
-  onSelect: (job: Job) => void
+  onSelect: (service: Service) => void
 }) {
   const dialog = useRef<HTMLDialogElement>(null)
-  const index = jobs.findIndex((item) => item.id === job.id)
+  const related = SERVICES.find((item) => item.id === service.related)
+  const index = SERVICES.findIndex((item) => item.id === service.id)
   const move = (step: number) =>
-    onSelect(jobs[(index + step + jobs.length) % jobs.length])
+    onSelect(SERVICES[(index + step + SERVICES.length) % SERVICES.length])
 
   useEffect(() => {
     const element = dialog.current!
@@ -32,24 +34,25 @@ export default function JobDialog({
 
   useEffect(() => {
     if (dialog.current) dialog.current.scrollTop = 0
-  }, [job])
+  }, [service])
 
   return (
     <dialog
       ref={dialog}
-      className="m-auto w-[94%] max-w-3xl max-h-[92dvh] rounded-xl bg-background text-foreground shadow-xl backdrop:bg-foreground/70"
-      aria-labelledby="job-dialog-title"
+      className="m-auto w-[94%] max-w-lg max-h-[92dvh] rounded-xl bg-background text-foreground shadow-xl backdrop:bg-foreground/70"
+      aria-labelledby="service-dialog-title"
       onCancel={onClose}
       onClick={(event) => {
         if (event.target === event.currentTarget) onClose()
       }}
       onKeyDown={(event) => {
+        if (!showNavigation) return
         if (event.key === "ArrowLeft") move(-1)
         if (event.key === "ArrowRight") move(1)
       }}
     >
       <div className="sticky top-0 bg-background border-b border-border flex items-center justify-between gap-3 px-5 py-3">
-        {jobs.length > 1 && (
+        {showNavigation && SERVICES.length > 1 && (
           <div className="flex items-center gap-3 text-sm font-semibold">
             <button
               type="button"
@@ -59,7 +62,7 @@ export default function JobDialog({
               ← Previous
             </button>
             <span className="text-foreground/60">
-              {index + 1} / {jobs.length}
+              {index + 1} / {SERVICES.length}
             </span>
             <button
               type="button"
@@ -80,54 +83,31 @@ export default function JobDialog({
         </button>
       </div>
       <div aria-live="polite">
-        <img
-          src={job.image}
-          alt=""
-          className="w-full h-[30dvh] object-cover bg-[#e8e0d4]"
-        />
         <div className="p-6 sm:p-8">
-          <p className="text-xs font-semibold uppercase tracking-wide text-accent">
-            {job.category} · {job.vehicle}
-          </p>
+          <ServiceIcon path={service.path} />
           <h2
-            id="job-dialog-title"
-            className="font-display mt-2 text-3xl font-bold"
+            id="service-dialog-title"
+            className="font-display mt-4 text-3xl font-bold"
           >
-            {job.title}
+            {service.title}
           </h2>
-          <p className="mt-2 text-lg">{job.summary}</p>
-          <h3 className="font-display mt-5 font-semibold">What’s included</h3>
-          <p className="mt-1 text-foreground/80 leading-relaxed">
-            {job.details}
+          <p className="mt-4 leading-relaxed text-foreground/80">
+            {service.desc}
           </p>
-          <div className="mt-6 flex flex-wrap items-center gap-4">
-            <QuoteLink
-              className="px-5 py-3"
-              href={withBase(`/?build=${job.id}#contact`)}
+          {related && (
+            <button
+              className="mt-4 block text-sm underline underline-offset-4"
+              onClick={() => onSelect(related)}
             >
-              Enquire about a similar build
-            </QuoteLink>
-            {job.reelUrl && (
-              <a
-                className="underline"
-                href={job.reelUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Watch on Instagram ↗
-              </a>
-            )}
-            {job.youtubeUrl && (
-              <a
-                className="underline"
-                href={job.youtubeUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Watch on YouTube ↗
-              </a>
-            )}
-          </div>
+              Related service · {related.title}
+            </button>
+          )}
+          <QuoteLink
+            href={withBase(`/?service=${service.id}#contact`)}
+            className="mt-6 inline-block px-5 py-3"
+          >
+            Enquire about this service
+          </QuoteLink>
         </div>
       </div>
     </dialog>

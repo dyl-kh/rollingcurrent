@@ -53,7 +53,7 @@ function CoverageMap() {
             r="10"
             stroke="white"
             strokeWidth="3"
-            fill="#e04a1a"
+            className="fill-accent"
           />
           <text x="318" y="196" textAnchor="end" fontSize="22" fontWeight="700">
             Geelong
@@ -112,7 +112,7 @@ export default function ServiceArea() {
             className="inline-block mt-6 px-5 py-3"
             href={contact.phone ? `tel:${contact.phone}` : "#contact"}
           >
-            {contact.phone ? "Call Liam" : "Check your town with Liam"}
+            {contact.phone ? "Call Liam" : "Unsure? Get in Contact"}
           </QuoteLink>
         </div>
         <CoverageMap />

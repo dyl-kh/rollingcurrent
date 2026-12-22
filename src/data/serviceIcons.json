@@ -1,0 +1,12 @@
+{
+  "dual-battery": "M3 7h18v13H3z M6 7V4h3v3m6 0V4h3v3M6 13h4m-2-2v4m6-2h4",
+  "solar": "M5 9h14l3 10H2z M9 9 8 19m7-10 1 10M4 14h16M12 2v3M5 3l2 2m12-2-2 2",
+  "dc-dc": "M14 2 4 14h7l-1 8 10-12h-7z",
+  "canopy": "M2 18V7l4-3h12l4 3v11H2Zm0-11h20M8 7v11m8-11v11M4 21h16",
+  "touring": "M3 16V9h11v7H3m11-6h4l3 3v3h-7M5 6h7M7 18a2 2 0 1 1-4 0 2 2 0 1 1 4 0m14 0a2 2 0 1 1-4 0 2 2 0 1 1 4 0",
+  "lighting": "M3 8h18v9H3zM7 11v3m5-3v3m5-3v3M12 2v3M4 3l2 2m14-2-2 2M6 17v3m12-3v3",
+  "uhf": "M6 8h12v13H6zM9 8V2m5 6V5M9 12h6m-6 3h6m-6 3h2",
+  "towing": "M8 3v5m8-5v5M5 8h14v4a7 7 0 0 1-14 0zM12 19v3",
+  "rear-view": "M3 5h18v13H3zM8 21h8m-4-3v3M9 14l2-5m4 5-2-5",
+  "repairs": "M14 6a6 6 0 0 0-3 7l-7 7 2 2 7-7a6 6 0 0 0 8-7l-4 4-4-4 4-4a6 6 0 0 0-3 2"
+}

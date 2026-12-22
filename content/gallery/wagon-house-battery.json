@@ -1,0 +1,35 @@
+{
+  "title": "Wagon house battery",
+  "category": "Dual Battery",
+  "vehicle": "4WD wagon",
+  "summary": "A second battery for weekends away, isolated from the starter.",
+  "details": "AGM house battery, DC-DC charging, and a cabin switch for the accessories. Cable runs are fused at the battery so a fault in the back cannot take the starter with it.",
+  "highlights": [
+    "AGM battery",
+    "DC-DC charging"
+  ],
+  "services": [
+    "dual-battery",
+    "dc-dc"
+  ],
+  "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=80",
+  "order": 7,
+  "featured": false,
+  "equipment": [
+    {
+      "group": "Battery system",
+      "items": [
+        "AGM house battery",
+        "Starter battery isolation",
+        "DC-DC charging"
+      ]
+    },
+    {
+      "group": "Accessory wiring",
+      "items": [
+        "Cabin accessory switch",
+        "Battery-end fuses"
+      ]
+    }
+  ]
+}

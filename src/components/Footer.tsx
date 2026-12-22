@@ -1,3 +1,4 @@
+import SocialIcon from "./SocialIcon"
 import NavLinks from "./NavLinks"
 import { contact } from "@/data/contact"
 
@@ -23,12 +24,17 @@ export default function Footer() {
                   href={url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-semibold underline"
+                  className="inline-flex items-center gap-1.5 font-semibold transition-colors hover:text-accent-hover"
                 >
-                  {name} ↗
+                  <SocialIcon name={name} />
+                  {name}
                 </a>
               ) : (
-                <span key={name} className="text-foreground/60">
+                <span
+                  key={name}
+                  className="inline-flex items-center gap-1.5 text-foreground/60"
+                >
+                  <SocialIcon name={name} />
                   {name} (coming soon)
                 </span>
               ),

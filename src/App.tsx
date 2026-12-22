@@ -1,5 +1,8 @@
 import { useState, useEffect } from "react"
-import { appPathname } from "./paths"
+import { appPathname, withBase } from "./paths"
+import { JOBS } from "./data/jobs"
+import JobPage from "./gallery/JobPage"
+import ServicesPage from "./ServicesPage"
 import Gallery from "./Gallery"
 import Header from "./components/Header"
 import Footer from "./components/Footer"
@@ -8,22 +11,26 @@ import Hero from "./home/Hero"
 import Services from "./home/Services"
 import WorkPreview from "./home/WorkPreview"
 import ServiceArea from "./home/ServiceArea"
-import About from "./home/About"
+import AboutPage from "./AboutPage"
 import Contact from "./home/Contact"
 
 export default function App() {
   const [scrolled, setScrolled] = useState(false)
   const [pastHero, setPastHero] = useState(false)
   const pathname = appPathname()
-  const isGallery = pathname === "/gallery"
+  const job = JOBS.find((item) => pathname === `/gallery/${item.id}`)
 
   useEffect(() => {
-    if (!isGallery && window.location.hash) {
+    if (pathname === "/" && window.location.hash) {
+      if (window.location.hash === "#about") {
+        window.location.replace(withBase("/about"))
+        return
+      }
       document
         .getElementById(window.location.hash.slice(1))
         ?.scrollIntoView({ behavior: "instant" })
     }
-  }, [isGallery])
+  }, [pathname])
 
   useEffect(() => {
     function onScroll() {
@@ -36,9 +43,15 @@ export default function App() {
   }, [])
 
   return (
-    <div className="min-h-full bg-[#faf7f2]">
+    <div className="min-h-full bg-[#dbdbdb]">
       <Header scrolled={scrolled} pathname={pathname} />
-      {isGallery ? (
+      {pathname === "/about" ? (
+        <AboutPage />
+      ) : pathname === "/services" ? (
+        <ServicesPage />
+      ) : job ? (
+        <JobPage job={job} />
+      ) : pathname === "/gallery" || pathname.startsWith("/gallery/") ? (
         <Gallery />
       ) : (
         <>
@@ -46,7 +59,6 @@ export default function App() {
           <WorkPreview />
           <Services />
           <ServiceArea />
-          <About />
           <Contact />
         </>
       )}

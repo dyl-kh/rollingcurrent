@@ -1,3 +1,4 @@
+import { withBase } from "@/paths"
 import victronLogo from "@/imports/victron-logo.svg"
 
 export default function VictronBanner() {
@@ -21,10 +22,10 @@ export default function VictronBanner() {
         </div>
       </div>
       <a
-        href="#contact"
+        href={withBase("/#contact")}
         className="font-display shrink-0 px-5 py-2.5 rounded border border-[#1B72BE] text-[#1B72BE] text-sm font-semibold hover:bg-[#1B72BE] hover:text-white transition-all duration-200 whitespace-nowrap"
       >
-        Get a Quote
+        Get an Estimate
       </a>
     </div>
   )
